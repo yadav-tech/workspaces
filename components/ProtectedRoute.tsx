@@ -123,14 +123,24 @@ const ProtectedRoute: React.FC = () => {
     "/live-academy",
     "/campus-tour",
     "/global-events",
+    "/wallet",
+    "/download-app",
   ];
   const facultyAllowedPaths = [
     "/college-hub",
     "/profile",
     "/chat",
     "/feedback",
-    "/edit-profile",
+    "/edit-faculty-profile",
+    "/faculty-common-room",
+    "/faculty",
+    "/my-consultations",
+    "/wallet",
+    "/add-coins",
+    "/send-coins",
+    "/about-us",
     "/subscriptions",
+    "/faculty-coming-soon",
   ];
   const studentBlockedPaths = ["/common-room", "/edit-parent-profile"];
 

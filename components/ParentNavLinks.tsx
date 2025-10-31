@@ -60,6 +60,13 @@ const ParentNavLinks: React.FC<ParentNavLinksProps> = ({
             <NavLink to="/about" className={navLinkClasses} onClick={closeMobileMenu}>About Us</NavLink>
             <NavLink to="/download-app" className={navLinkClasses} onClick={closeMobileMenu}>Download App</NavLink>
             <NavLink to="/feedback" id={`tour-feedback${idSuffix}`} className={navLinkClasses} onClick={closeMobileMenu}>Feedback</NavLink>
+            <NavLink
+                      to="/wallet"
+                      className={navLinkClasses}
+                      onClick={closeMobileMenu}
+                    >
+                      My Wallet
+                    </NavLink>
 
             <hr className="my-3 border-slate-200/60" />
 
