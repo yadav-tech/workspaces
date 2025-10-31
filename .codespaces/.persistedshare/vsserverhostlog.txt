@@ -1536,3 +1536,52 @@ LOGO=ubuntu-logo
 [2025-10-31T06:34:31.833Z] Stop (916 ms): Resolving Remote for VSC start
 [2025-10-31T06:38:14.839Z] New EH opened, aborting shutdown
 [06:38:14] New EH opened, aborting shutdown
+[2025-10-31T06:39:08.453Z] [06:39:08] [127.0.0.1][c4edfc7e][ExtensionHostConnection] <1669> Extension Host Process exited with code: 0, signal: null.
+[2025-10-31T06:42:26.348Z] [06:42:26] Getting Manifest... github.copilot-chat
+[2025-10-31T06:42:26.394Z] [06:42:26] Installing extension: github.copilot-chat {
+  enable: ********,
+  isApplicationScoped: ********,
+  isMachineScoped: false,
+  installEverywhere: ********,
+  installPreReleaseVersion: false,
+  pinned: false,
+  profileLocation: Vr {
+    scheme: 'file',
+    authority: '',
+    path: '/home/codespace/.vscode-remote/extensions/extensions.json',
+    query: '',
+    fragment: '',
+    _formatted: 'file:///home/codespace/.vscode-remote/extensions/extensions.json',
+    _fsPath: '/home/codespace/.vscode-remote/extensions/extensions.json'
+  },
+  productVersion: { version: '1.105.1', date: '2025-10-14T22:33:36.618Z' }
+}
+[2025-10-31T06:42:26.516Z] [06:42:26] Getting Manifest... github.copilot
+[2025-10-31T06:42:26.523Z] [06:42:26] Installing extension: github.copilot {
+  enable: ********,
+  isApplicationScoped: ********,
+  isMachineScoped: false,
+  installEverywhere: ********,
+  installPreReleaseVersion: false,
+  pinned: false,
+  profileLocation: Vr {
+    scheme: 'file',
+    authority: '',
+    path: '/home/codespace/.vscode-remote/extensions/extensions.json',
+    query: '',
+    fragment: '',
+    _formatted: 'file:///home/codespace/.vscode-remote/extensions/extensions.json',
+    _fsPath: '/home/codespace/.vscode-remote/extensions/extensions.json'
+  },
+  productVersion: { version: '1.105.1', date: '2025-10-14T22:33:36.618Z' },
+  installGivenVersion: false,
+  context: { dependecyOrPackExtensionInstall: ******** }
+}
+[2025-10-31T06:42:27.978Z] [06:42:27] Extension signature verification result for github.copilot: Success. Internal Code: 0. Executed: ********. Duration: 1433ms.
+[2025-10-31T06:42:28.439Z] [06:42:28] Extension signature verification result for github.copilot-chat: Success. Internal Code: 0. Executed: ********. Duration: 1507ms.
+[2025-10-31T06:42:28.972Z] [06:42:28] Extracted extension to file:///home/codespace/.vscode-remote/extensions/github.copilot-chat-0.32.4: github.copilot-chat
+[2025-10-31T06:42:28.999Z] [06:42:28] Renamed to /home/codespace/.vscode-remote/extensions/github.copilot-chat-0.32.4
+[2025-10-31T06:42:29.044Z] [06:42:29] Extracted extension to file:///home/codespace/.vscode-remote/extensions/github.copilot-1.388.0: github.copilot
+[2025-10-31T06:42:29.055Z] [06:42:29] Renamed to /home/codespace/.vscode-remote/extensions/github.copilot-1.388.0
+[2025-10-31T06:42:29.069Z] [06:42:29] Extension installed successfully: github.copilot-chat file:///home/codespace/.vscode-remote/extensions/extensions.json
+[06:42:29] Extension installed successfully: github.copilot file:///home/codespace/.vscode-remote/extensions/extensions.json

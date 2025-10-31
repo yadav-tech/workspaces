@@ -1536,3 +1536,52 @@ LOGO=ubuntu-logo
 [1m[38;2;143;99;79m[933 ms] Stop[39m[22m (916 ms): Resolving Remote for VSC start
 [[1m[38;2;99;143;79m304623 ms[39m[22m] New EH opened, aborting shutdown
 [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m38[39m[22m:[1m[38;2;86;156;214m14[39m[22m] New EH opened, aborting shutdown
+[[1m[38;2;99;143;79m358237 ms[39m[22m] [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m39[39m[22m:[1m[38;2;86;156;214m08[39m[22m] [[1m[38;2;86;156;214m127.0.0.1[39m[22m][c4edfc7e][ExtensionHostConnection] <[1m[38;2;86;156;214m1669[39m[22m> Extension Host Process exited with code: [1m[38;2;86;156;214m0[39m[22m, signal: null.
+[[1m[38;2;99;143;79m556132 ms[39m[22m] [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m42[39m[22m:[1m[38;2;86;156;214m26[39m[22m] Getting Manifest... github.copilot-chat
+[[1m[38;2;99;143;79m556178 ms[39m[22m] [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m42[39m[22m:[1m[38;2;86;156;214m26[39m[22m] Installing extension: github.copilot-chat {
+  enable: ********,
+  isApplicationScoped: ********,
+  isMachineScoped: false,
+  installEverywhere: ********,
+  installPreReleaseVersion: false,
+  pinned: false,
+  profileLocation: Vr {
+    scheme: 'file',
+    authority: '',
+    path: '/home/codespace/.vscode-remote/extensions/extensions.json',
+    query: '',
+    fragment: '',
+    _formatted: 'file:///home/codespace/.vscode-remote/extensions/extensions.json',
+    _fsPath: '/home/codespace/.vscode-remote/extensions/extensions.json'
+  },
+  productVersion: { version: '[1m[38;2;86;156;214m1.105.1[39m[22m', date: '2025-10-14T22:[1m[38;2;86;156;214m33[39m[22m:36.618Z' }
+}
+[[1m[38;2;99;143;79m556300 ms[39m[22m] [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m42[39m[22m:[1m[38;2;86;156;214m26[39m[22m] Getting Manifest... github.copilot
+[[1m[38;2;99;143;79m556307 ms[39m[22m] [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m42[39m[22m:[1m[38;2;86;156;214m26[39m[22m] Installing extension: github.copilot {
+  enable: ********,
+  isApplicationScoped: ********,
+  isMachineScoped: false,
+  installEverywhere: ********,
+  installPreReleaseVersion: false,
+  pinned: false,
+  profileLocation: Vr {
+    scheme: 'file',
+    authority: '',
+    path: '/home/codespace/.vscode-remote/extensions/extensions.json',
+    query: '',
+    fragment: '',
+    _formatted: 'file:///home/codespace/.vscode-remote/extensions/extensions.json',
+    _fsPath: '/home/codespace/.vscode-remote/extensions/extensions.json'
+  },
+  productVersion: { version: '[1m[38;2;86;156;214m1.105.1[39m[22m', date: '2025-10-14T22:[1m[38;2;86;156;214m33[39m[22m:36.618Z' },
+  installGivenVersion: false,
+  context: { dependecyOrPackExtensionInstall: ******** }
+}
+[[1m[38;2;99;143;79m557762 ms[39m[22m] [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m42[39m[22m:[1m[38;2;86;156;214m27[39m[22m] Extension signature verification result for github.copilot: Success. Internal Code: 0. Executed: ********. Duration: 1433ms.
+[[1m[38;2;99;143;79m558223 ms[39m[22m] [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m42[39m[22m:[1m[38;2;86;156;214m28[39m[22m] Extension signature verification result for github.copilot-chat: Success. Internal Code: 0. Executed: ********. Duration: 1507ms.
+[[1m[38;2;99;143;79m558756 ms[39m[22m] [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m42[39m[22m:[1m[38;2;86;156;214m28[39m[22m] Extracted extension to file:///home/codespace/.vscode-remote/extensions/github.copilot-chat-0.32.4: github.copilot-chat
+[[1m[38;2;99;143;79m558783 ms[39m[22m] [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m42[39m[22m:[1m[38;2;86;156;214m28[39m[22m] Renamed to /home/codespace/.vscode-remote/extensions/github.copilot-chat-0.32.4
+[[1m[38;2;99;143;79m558828 ms[39m[22m] [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m42[39m[22m:[1m[38;2;86;156;214m29[39m[22m] Extracted extension to file:///home/codespace/.vscode-remote/extensions/github.copilot-1.388.0: github.copilot
+[[1m[38;2;99;143;79m558839 ms[39m[22m] [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m42[39m[22m:[1m[38;2;86;156;214m29[39m[22m] Renamed to /home/codespace/.vscode-remote/extensions/github.copilot-1.388.0
+[[1m[38;2;99;143;79m558853 ms[39m[22m] [[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m42[39m[22m:[1m[38;2;86;156;214m29[39m[22m] Extension installed successfully: github.copilot-chat file:///home/codespace/.vscode-remote/extensions/extensions.json
+[[1m[38;2;86;156;214m06[39m[22m:[1m[38;2;86;156;214m42[39m[22m:[1m[38;2;86;156;214m29[39m[22m] Extension installed successfully: github.copilot file:///home/codespace/.vscode-remote/extensions/extensions.json
